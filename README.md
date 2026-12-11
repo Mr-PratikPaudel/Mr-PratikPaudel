@@ -5,9 +5,7 @@
 Email Me 👉 ✉️ **pratikpaudel101@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently Studying:** Computer Engineering
-- 🌱 **I’m currently learning:** Cyber Security
-- 👯 **I’m looking to collaborate on:** Cyber Security Projects
-- 🤔 **I’m looking for help with:** Pentesting
+- 👯 **I’m looking to collaborate on:** Development Projects
 - 📫 **How to reach me:** pratikpaudel101@gmail.com
 - ⚡ **Fun fact:** I Love Tech and Tech Loves Me
 - You can access my latest build at (https://dist-pratik-9b26.vercel.app/)
